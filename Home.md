@@ -47,12 +47,12 @@ Command syntax is shown as follows:
    ```
    muse new my-bot typescript -g
    ```
-- Option names can be given in either camelCase or dash-case. --myOptionName is equivalent to --my-option-name.
+- Option names can be given in either camelCase or dash-case. `--myOptionName` is equivalent to `--my-option-name`.
 
 
 ### Boolean options
 
-Boolean options has one forms --thisOption sets the flag. If no option is supplied, the flag remains in its default state, as listed in the reference documentation.
+Boolean options has one forms `--thisOption` sets the flag. If no option is supplied, the flag remains in its default state, as listed in the reference documentation.
 
 ### Relative paths
 
