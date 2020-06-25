@@ -18,7 +18,7 @@ This will cover how you can go about installing MuseCLI, both for contribution a
 5. Create a new branch and make your contribution
 6. Make a pull request on GitHub for me to review
 
-## Setting up Sensitive Information
+## Sensitive Information
 
 You must at all cost keep your sensitive information like [Discord Bot Token](#getting-a-discord-bot-token) and [YouTube API Key](https://console.cloud.google.com/apis/library/youtube.googleapis.com?id=125bab65-cfb6-4f25-9826-4dcc309bc508) safe and the best way to do that is via environment variables. You can set them directly in your SYSTEM ENV, but setting them inside a `.env` file in your project root folder is recommended:
 ```
