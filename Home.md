@@ -30,8 +30,9 @@ Replace `typescript` with `javascript` if you wish to code in JavaScript. As of 
 For TypeScript: depending on the package manager, run `npm build` or `yarn build` to build the project and `npm start` or `yarn start` or run the project.\
 During development, you may need the project to auto-reload, so you may run `npm dev` or `yarn dev` for both TypeScript and JavaScript.
 
-> When you run `muse new my-first-bot` a new folder, named `my-first-bot`, will be created in the current working directory. Since you want to be able to create files inside that folder, make sure you have sufficient rights in the current working directory before running the command.\
-If the current working directory is not the right place for your project, you can change to a more appropriate directory by running `cd <path-to-other-directory>` first.
+> When you run `muse new my-first-bot` a new folder, named `my-first-bot`, will be created in the current working directory. Since you want to be able to create files inside that folder, make sure you have sufficient rights in the current working directory before running the command.
+> 
+> If the current working directory is not the right place for your project, you can change to a more appropriate directory by running `cd <path-to-other-directory>` first.
 
 
 
