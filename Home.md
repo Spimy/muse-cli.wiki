@@ -20,8 +20,6 @@ For details about changes between versions, and information about updating from 
 
 ## Basic workflow
 
-Invoke the tool on the command line through the muse executable.
-
 To create, and build a new, basic muse project in typescript, go to the parent directory of your new workspace use the following commands:
 ```
 muse new my-first-bot typescript
