@@ -20,7 +20,7 @@ This will cover how you can go about installing MuseCLI, both for contribution a
 
 ## Sensitive Information
 
-You must at all cost keep your sensitive information like [Discord Bot Token](#getting-a-discord-bot-token) and [YouTube API Key](https://console.cloud.google.com/apis/library/youtube.googleapis.com?id=125bab65-cfb6-4f25-9826-4dcc309bc508) safe and the best way to do that is via environment variables. You can set them directly in your SYSTEM ENV, but setting them inside a `.env` file in your project root folder is recommended:
+You must at all cost keep your sensitive information like [Discord Bot Token](https://github.com/Spimy/muse-cli/wiki/Getting-a-Discord-Bot-Token) and [YouTube API Key](https://console.cloud.google.com/apis/library/youtube.googleapis.com?id=125bab65-cfb6-4f25-9826-4dcc309bc508) safe and the best way to do that is via environment variables. You can set them directly in your SYSTEM ENV, but setting them inside a `.env` file in your project root folder is recommended:
 ```
 TOKEN=bot_token
 YOUTUBE_API_KEY=api_key
