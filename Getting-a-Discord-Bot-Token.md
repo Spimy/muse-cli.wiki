@@ -1,4 +1,4 @@
-# Discord Bot Token
+Getting a discord bot token is important as this it is used to authenticate your client into the Discord API.
 
 1. Head on over to [Discord's Developer Page](https://discordapp.com/developers/applications/)
 2. Sign in with your Discord account, if you are not already signed in
