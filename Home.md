@@ -1,5 +1,5 @@
 # MuseCLI Overview and Command Reference
-MuseCLI generates a discord.js bot with music features for you. You can use the `generate` command to automatically generate boilerplate for commands and events so you don't have to keep re-writing the same code every time you create a new command.
+MuseCLI generates a discord.js bot with music features for you. You can use the `generate` command to automatically generate boilerplate for commands and events so you don't have to keep re-writing the same code every time you create a new component.
 
 
 
