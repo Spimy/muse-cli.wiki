@@ -40,7 +40,7 @@ During development, you may need the project to auto-reload, so you may run `npm
 
 Command syntax is shown as follows:
 
-`muse`_`subcommandNameOrAlias <requiredArgs>`_`[options]`
+`muse`_`commandNameOrAlias <requiredArgs>`_`[options]`
 - Most commands, and some options, have aliases. Aliases are shown in the syntax statement for each command.
 - Option names are prefixed with a double dash (--). Option aliases are prefixed with a single dash (-). Arguments are not prefixed. For example:
    ```
