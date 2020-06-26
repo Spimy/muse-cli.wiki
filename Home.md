@@ -1,5 +1,5 @@
 # MuseCLI Overview and Command Reference
-MuseCLI generates a discord.js bot with music features for you! You can use the `generate` subcommand to automatically generate boilerplate codes for commands and events so you don't have to keep rewriting repeated codes!
+MuseCLI generates a discord.js bot with music features for you. You can use the `generate` command to automatically generate boilerplate for commands and events so you don't have to keep re-writing the same code every time you create a new command.
 
 
 
@@ -14,13 +14,13 @@ Install the CLI using the yarn package manager:
 yarn global add muse-cli
 ```
 
-For details about changes between versions, and information about updating from previous releases, see the Releases tab on GitHub: https://github.com/Spimy/muse-cli/releases
+For details about changes between versions, and information about updating from previous releases, see the Releases tab: https://github.com/Spimy/muse-cli/releases
 
 
 
 ## Basic workflow
 
-To create, and build a new, basic muse project in typescript, go to the parent directory of your new workspace use the following commands:
+To create and build a new, basic muse project in typescript, go to the parent directory of your new workspace use the following commands:
 ```
 muse new my-first-bot typescript
 cd my-first-bot
